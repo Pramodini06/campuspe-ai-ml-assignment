@@ -1,0 +1,54 @@
+[
+  {
+    "finding": "Benchmark size and positive-label share",
+    "n": 1200,
+    "positive_rate": 0.0858
+  },
+  {
+    "finding": "Mean simulated skill recall by label",
+    "unsuitable": 0.1855,
+    "suitable": 0.4346
+  },
+  {
+    "finding": "Mandatory-skill coverage by label",
+    "unmet_rate_unsuitable": 0.938,
+    "unmet_rate_suitable": 0.5243
+  },
+  {
+    "finding": "Label mix by experience evidence status",
+    "rates_by_status": {
+      "below": {
+        "0": 0.9588,
+        "1": 0.0412
+      },
+      "meets": {
+        "0": 0.9057,
+        "1": 0.0943
+      },
+      "unknown": {
+        "0": 0.8723,
+        "1": 0.1277
+      }
+    }
+  },
+  {
+    "finding": "Feature/label correlations (descriptive only)",
+    "correlations": {
+      "skill_recall": {
+        "skill_recall": 1.0,
+        "mandatory_met": 0.3428,
+        "label": 0.3535
+      },
+      "mandatory_met": {
+        "skill_recall": 0.3428,
+        "mandatory_met": 1.0,
+        "label": 0.3907
+      },
+      "label": {
+        "skill_recall": 0.3535,
+        "mandatory_met": 0.3907,
+        "label": 1.0
+      }
+    }
+  }
+]
